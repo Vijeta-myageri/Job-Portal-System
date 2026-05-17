@@ -1,0 +1,26 @@
+.job-card {
+    height: 100%;
+}
+
+.job-title {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.job-type-badge {
+    background-color: rgba(0, 86, 179, 0.1);
+    color: var(--primary-color);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.job-company {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.job-details span {
+    font-size: 0.95rem;
+}
